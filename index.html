@@ -3,50 +3,64 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Free AI Discovery — Zion Tech Group</title>
-  <meta name="description" content="One free online AI Discovery questionnaire: immediate browser report, transparent assumptions and related apps. No payment or meeting required.">
-  <link rel="canonical" href="https://ziontechgroup.com/discovery/">
+  <title>Free Online AI &amp; IT Discovery | Zion Tech Group</title>
+  <meta name="description" content="Start Zion's free online Discovery: seven business questions, relevant tools and guides, and an email summary request. No payment or meeting required.">
+  <link rel="canonical" href="https://ziontechgroup.com/en/discovery/">
   <script>
   (function () {
     'use strict';
-    const target = new URL('https://ziontechgroup.com/discovery/');
+    const target = new URL('https://ziontechgroup.com/en/discovery/');
     const query = new URLSearchParams(window.location.search);
-    // Preserve bounded campaign attribution only, not email, identity or arbitrary query data.
-    for (const key of ['utm_source','utm_medium','utm_campaign','utm_content','utm_term']) {
+    // Preserve bounded campaign attribution only, never identity or redirect parameters.
+    for (const key of ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term']) {
       const value = query.get(key);
-      if (value) target.searchParams.set(key, value.replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, 120));
+      if (value) {
+        const campaign = value.replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, 120);
+        if (campaign) target.searchParams.set(key, campaign);
+      }
     }
     window.location.replace(target.href);
   }());
   </script>
-  <noscript><meta http-equiv="refresh" content="0;url=https://ziontechgroup.com/discovery/"></noscript>
+  <noscript><meta http-equiv="refresh" content="0;url=https://ziontechgroup.com/en/discovery/"></noscript>
   <link rel="stylesheet" href="./assets/zion.css">
+  <style>
+    body { font-size: 1rem; }
+    header, footer { padding-block: 1.5rem; }
+    main { padding-block: 2rem; }
+    .card p, .card li, .cta { font-size: 1rem; }
+    .cta { min-height: 2.75rem; height: auto; padding: .75rem 1rem; }
+    a:focus-visible { outline: 3px solid #93c5fd; outline-offset: 4px; }
+    .card a:not(.cta), footer a, nav a { text-decoration: underline; text-underline-offset: .2em; }
+  </style>
 </head>
 <body>
   <a href="#main">Skip to content</a>
   <header class="wrap">
     <nav aria-label="Primary navigation">
       <a href="https://ziontechgroup.com/">Zion Tech Group</a> ·
-      <a href="https://ziontechgroup.com/apps/">Apps</a> ·
+      <a href="https://ziontechgroup.com/apps/">Tools and guides</a> ·
       <a href="https://ziontechgroup.com/zion-network/">App Network</a>
     </nav>
   </header>
   <main id="main" class="wrap">
     <section class="card">
-      <h1>Your free Discovery is now in one place</h1>
-      <p>We consolidated this older questionnaire into the maintained free AI &amp; Automation Discovery. One flow avoids duplicate report and email logic.</p>
-      <p><a class="cta" href="https://ziontechgroup.com/discovery/">Continue to free Discovery</a></p>
+      <h1>Start your free online Discovery</h1>
+      <p>Answer seven business questions and see up to four suggested tools, guides or services for the process you want to improve.</p>
+      <p><a class="cta" href="https://ziontechgroup.com/en/discovery/">Continue to free Discovery</a></p>
       <ul>
-        <li>Always free and online. No credit card, required meeting or purchase.</li>
-        <li>Your report appears immediately in the browser, with transparent assumptions and related app paths.</li>
-        <li>The same report is submitted for email delivery to your validated address and commercial@ziontechgroup.com. Provider acceptance does not prove inbox delivery.</li>
-        <li>Copy, download and manual-email fallbacks remain available in the maintained questionnaire.</li>
+        <li>Free and online, with no payment or meeting required.</li>
+        <li>Review the suggested resources and your summary on screen.</li>
+        <li>Request email copies for you and commercial@ziontechgroup.com. The questionnaire shows the email request status; inbox delivery must be confirmed separately.</li>
+        <li>Continue discussing scope and next steps with the commercial team by email.</li>
       </ul>
-      <p>Results are planning guidance, not measured savings, a technical audit or implementation approval. Review each recommended app to distinguish calculators, service pages and documented concepts.</p>
-      <p>No purchase, reservation, dispatch or paid engagement is created. Any later paid implementation is optional and separate.</p>
-      <p>If automatic navigation is unavailable, use the link above. Do not include passwords, bank details or confidential client information in the questionnaire.</p>
+      <p><a href="https://ziontechgroup.com/discovery/">Prefere português? Comece o Discovery gratuito.</a></p>
+      <p>If this page does not continue automatically, use the link above.</p>
     </section>
   </main>
-  <footer class="wrap"><p>© Zion Tech Group · <a href="https://ziontechgroup.com/discovery/">Free Discovery</a> · <a href="https://ziontechgroup.com/apps/">Explore related apps</a></p></footer>
+  <footer class="wrap">
+    <p>© Zion Tech Group · <a href="mailto:commercial@ziontechgroup.com">commercial@ziontechgroup.com</a> · <a href="https://wa.me/5511976140076">WhatsApp +55 11 97614-0076</a></p>
+    <p><a href="https://ziontechgroup.com/apps/">Explore tools and guides</a> · <a href="https://ziontechgroup.com/zion-network/">App Network</a></p>
+  </footer>
 </body>
 </html>
