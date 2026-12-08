@@ -1,35 +1,26 @@
 # Zion Discovery
 
-Part of the **Zion Network** constellation for [Zion Tech Group](https://ziontechgroup.com).
+This legacy entry point forwards visitors to the maintained, free online Discovery questionnaire:
 
-| | |
-|---|---|
-| Custom domain | `discovery.ziontechgroup.com` |
-| GitHub Pages | https://ziontechgroup.com/zion-discovery/ |
-| Hub | https://ziontechgroup.com/zion-network/ |
-| Source catalog | https://ziontechgroup.com |
+- [English questionnaire](https://ziontechgroup.com/en/discovery/)
+- [Questionário em português](https://ziontechgroup.com/discovery/)
+- [Tools and guides](https://ziontechgroup.com/apps/)
+- [Zion App Network](https://ziontechgroup.com/zion-network/)
 
-## DNS
+Discovery asks seven business questions, presents up to four suggested resources on screen and requests an email copy for the participant and commercial@ziontechgroup.com. Provider acceptance is distinct from confirmed inbox delivery. No payment or meeting is required.
 
-Add a CNAME at your DNS host:
+## Hosting
 
-```
-discovery.ziontechgroup.com.  CNAME  zion-support.github.io.
-```
+GitHub Pages publishes `main` from the repository root. The existing `CNAME` remains `discovery.ziontechgroup.com`; its DNS configuration must resolve to the GitHub Pages host. A successful Pages build does not by itself confirm public DNS availability.
 
-GitHub Pages is already enabled on `main` (`/`). HTTPS certificate provisions after the CNAME is in place. `ziontechgroup.com` is already a verified GitHub Pages domain on the primary site.
+## Redirect behavior
 
-## Network
+`index.html` uses a fixed HTTPS destination, retains only the five bounded UTM campaign fields, and drops other query parameters and fragments. A visible link and a no-JavaScript refresh use the same destination. This repository no longer operates a separate questionnaire or sells a Discovery report.
 
-- [Zion Network](https://ziontechgroup.com/zion-network/) — `network.ziontechgroup.com`
-- [Zion Agents](https://ziontechgroup.com/zion-agents/) — `agents.ziontechgroup.com`
-- [Zion Discovery](https://ziontechgroup.com/zion-discovery/) — `discovery.ziontechgroup.com`
-- [Zion Plans](https://ziontechgroup.com/zion-plans/) — `plans.ziontechgroup.com`
-- [Zion Field](https://ziontechgroup.com/zion-field/) — `field.ziontechgroup.com`
-- [Zion Status](https://ziontechgroup.com/zion-status/) — `status.ziontechgroup.com`
-- [Zion Tools](https://ziontechgroup.com/zion-tools/) — `tools.ziontechgroup.com`
-- [Zion Portal](https://ziontechgroup.com/zion-portal/) — `portal.ziontechgroup.com`
+## Contact
 
-Official commercial menu (only these four): Discovery $99 · Consulting $499 · Starter $2,500 · Growth $8,000/mo.
+commercial@ziontechgroup.com · [WhatsApp +55 11 97614-0076](https://wa.me/5511976140076)
 
-Contact: kleber@ziontechgroup.com · +1 302 464 0950 · 364 E Main St STE 1008, Middletown, DE 19709
+## Verification
+
+Check the actual redirect script with plain URLs, valid UTM fields, oversized values and arbitrary redirect/identity parameters. Confirm the public destination and Pages deployment after merging. Email receipt requires its own controlled end-to-end test.
